@@ -31,7 +31,7 @@ jobs:
     steps:
       - add_ssh_keys:
           fingerprints:
-            - "SHA256:1WBi2toG3UT3dRHQIKB9ur78gBMBinG+3Bh54cwlA/g"
+            - "SHA256:rXxGF72uINc13wKzz8kjUi7FKfw9iSzb6RXYg7J710E"
       - checkout
       - attach_workspace:
           at: _build
