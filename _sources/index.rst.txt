@@ -11,7 +11,7 @@ Tuttavia, l’applicazione di questa normativa si è rivelata nel tempo compless
 
 A fronte di queste criticità, la **piattaforma TrasparenzAI**, realizzata nell'ambito della collaborazione istituzionale tra Consiglio Nazionale delle Ricerche (:term:`CNR`) e Autorità Nazionale Anticorruzione (:term:`ANAC`), nasce con lo scopo di semplificare e rendere più efficiente l’accesso e il monitoraggio delle informazioni pubblicate nella sezione :term:`Amministrazione Trasparente` dei siti delle amministrazioni pubbliche.
 
-Il progetto è disponibile al link:
+Ulteriori informazioni sul progetto sono disponibili al link:
  - https://progetto.trasparenzai.it
 
 La piattaforma è disponibile al link:
